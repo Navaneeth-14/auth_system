@@ -1,0 +1,5 @@
+Flask==3.1.2
+pymongo==4.15.5
+bcrypt==5.0.0
+PyJWT==2.9.0
+requests==2.31.0
